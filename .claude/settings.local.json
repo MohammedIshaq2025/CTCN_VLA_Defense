@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source:*)",
+      "Bash(python:*)",
+      "Bash(/data/gpfs/projects/punim2198/Ishaq/VLA_Frequency_Attack/envs/vla-attack/bin/python:*)"
+    ]
+  }
+}
